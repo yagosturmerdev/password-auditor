@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Nunca suba arquivos de senha reais
+senhas*.txt
+passwords*.txt
+!examples/*.txt
+
+# Editores
+.vscode/
+.idea/
+.DS_Store
