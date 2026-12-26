@@ -147,7 +147,7 @@ Use apenas com senhas suas ou com autorização. Não guarde arquivos de senhas 
 Este projeto nasceu do validador de senhas do meu plano de estudos de cibersegurança. A primeira versão (estrutura, análise de força, checagem no Have I Been Pwned, testes e CI) foi criada com auxílio de IA (Claude), que gerou e automatizou boa parte do código. Estou estudando cada parte e adicionando melhorias por conta própria:
 
 - [ ] Mais senhas comuns brasileiras na lista de senhas óbvias
-- [ ] Detecção de ano no fim da senha (ex: `Joao2024`)
+- [x] Detecção de ano no fim da senha (ex: `Joao2024`)
 - [ ] Detecção de leetspeak (ex: `s3nh4`)
 - [ ] Gerador de senha forte com o módulo `secrets` (`--gerar`)
 

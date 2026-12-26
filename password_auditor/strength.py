@@ -13,6 +13,7 @@ A ideia geral:
 
 import math
 import string
+from typing import final
 
 # Lista curta das senhas mais usadas (baseada em listas públicas de vazamentos).
 # Se a senha for exatamente uma dessas, a nota vai direto para zero.
@@ -174,6 +175,13 @@ def analyze(password):
     if has_repetition(password):
         score -= 10
         tips.append("Evite repetir o mesmo caractere várias vezes seguidas.")
+
+    final = password[-4:] # guarda os últimos 4 caracteres da senha
+    if final.isdigit():
+       ano = int(final)
+       if 1900 <= ano <= 2024:
+            score -= 20
+            tips.append("Evite usar anos recentes como '2024' no final da senha.")
 
     # Senha curta nunca passa de "fraca", não importa o resto.
     if len(password) < 8:

@@ -84,6 +84,12 @@ def test_nota_sempre_entre_0_e_100():
         assert 0 <= score <= 100
 
 
+def test_ano_no_final():
+    result = analyze("SenhaSegura2024")
+    assert result["score"] < 100
+    assert any("anos recentes" in tip for tip in result["tips"]) 
+
+
 def test_niveis():
     assert level_for(95) == "forte"
     assert level_for(65) == "boa"
