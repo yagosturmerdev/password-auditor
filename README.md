@@ -142,6 +142,15 @@ Os testes rodam automaticamente no GitHub Actions a cada push, em Python 3.10 a 
 
 Use apenas com senhas suas ou com autorização. Não guarde arquivos de senhas reais em texto puro além do tempo necessário para a auditoria, e nunca suba esses arquivos para o GitHub (o `.gitignore` já bloqueia `senhas*.txt` e `passwords*.txt`).
 
+## Como foi feito
+
+Este projeto nasceu do validador de senhas do meu plano de estudos de cibersegurança. A primeira versão (estrutura, análise de força, checagem no Have I Been Pwned, testes e CI) foi criada com auxílio de IA (Claude), que gerou e automatizou boa parte do código. Estou estudando cada parte e adicionando melhorias por conta própria:
+
+- [ ] Mais senhas comuns brasileiras na lista de senhas óbvias
+- [ ] Detecção de ano no fim da senha (ex: `Joao2024`)
+- [ ] Detecção de leetspeak (ex: `s3nh4`)
+- [ ] Gerador de senha forte com o módulo `secrets` (`--gerar`)
+
 ## Licença
 
 [MIT](LICENSE)
@@ -166,3 +175,5 @@ password-auditor --offline            # skips the breach check
 ```
 
 The CLI output is in Portuguese.
+
+**How it was made:** the first version was built with AI assistance (Claude); the improvements listed in "Como foi feito" are being added by me.
